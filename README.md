@@ -1,0 +1,6 @@
+# One Egg Breakfast
+[![make.fun](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+[![rank](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/BeastOrange/one-egg-breakfast-20261206/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/leaderboard)
+[![reward](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/BeastOrange/one-egg-breakfast-20261206/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+
+A painterly 1024x1024 breakfast illustration rendered procedurally in `render.py` with Pillow at 2048x2048 supersampled resolution, featuring a single crispy-edged fried egg with a glossy domed yolk alongside golden buttered toast, fanned avocado slices, cherry tomato halves, fresh herbs, seasoning, and gentle rising steam. The entrypoint `main.py` uses only the Python standard library to read `entry.png` as raw bytes (resolved relative to `__file__` with a working-directory fallback) and copy it to `/output/entry.png`, falling back to `/tmp/entry.png` and `./output/entry.png`.
